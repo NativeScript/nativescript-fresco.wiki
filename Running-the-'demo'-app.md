@@ -7,3 +7,6 @@ The demo application is linked to the source code of the nativescript-fresco plu
 
 After that go to the 'demo' folder and simply start the app via:
 `tns run android`
+
+# Run the app with {N} + Angular
+The demo application contains both the Vanila {N} and {N} + Angular source code which means the same app can be ran for both. By default running the app will lead to running the vanila version, if you want to run the app under Angular simply change the main in the package.json [here](https://github.com/NativeScript/nativescript-fresco/blob/master/demo/app/package.json#L3-L4).
