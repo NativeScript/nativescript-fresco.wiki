@@ -1,4 +1,4 @@
-Read about the **android-dts-generator** tool [here](https://github.com/NativeScript/android-dts-generator/blob/master/README.md).
+Read about the **android-dts-generator** tool [here](https://github.com/NativeScript/android-dts-generator/blob/master/README.md#finding-package-dependencies).
 
 After using the tool to generate the Fresco jar files call the following command inside the tool:
 
